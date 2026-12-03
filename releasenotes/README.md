@@ -18,6 +18,7 @@ Release notes record user-visible changes for each published version.
 
 ## Versions
 
+- [0.1.0](0.1.0.md) — First stable release
 - [0.1.0b1](0.1.0b1.md) — Initial beta release
 
 ## Adding a release

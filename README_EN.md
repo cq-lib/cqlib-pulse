@@ -19,7 +19,7 @@ that they have been altered from the originals.
 [中文教程](docs/tutorial_zh_CN.md) | [English Tutorial](docs/tutorial_en.md)
 
 `cqlib-pulse` is a standalone pulse-circuit extension for the Cqlib ecosystem.
-It supports Python 3.10+ and provides:
+It supports Python 3.11+ and provides:
 
 - QCIS pulse targets, waveforms, and instruction data structures;
 - mixed circuit construction, QCIS serialization and parsing, and channel timelines;
