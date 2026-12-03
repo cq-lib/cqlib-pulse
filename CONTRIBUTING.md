@@ -17,7 +17,7 @@ that they have been altered from the originals.
 ## Development setup
 
 ```bash
-git clone https://github.com/ruihuang02/cqlib-pulse.git
+git clone https://github.com/cq-lib/cqlib-pulse.git
 cd cqlib-pulse
 python -m venv .venv
 source .venv/bin/activate

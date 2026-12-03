@@ -18,7 +18,7 @@ that they have been altered from the originals.
 
 [中文教程](docs/tutorial_zh_CN.md) | [English Tutorial](docs/tutorial_en.md)
 
-`cqlib-pulse` 是一个支持 Python 3.10+、面向 Cqlib 生态的独立脉冲线路扩展包，提供：
+`cqlib-pulse` 是一个支持 Python 3.11+、面向 Cqlib 生态的独立脉冲线路扩展包，提供：
 
 - QCIS 脉冲目标、波形和指令数据结构；
 - `PulseCircuit` 混合线路构建、QCIS 序列化/反序列化和通道时间线；
